@@ -3,13 +3,14 @@
 # -------------- #
 
 [global]
+# Disable caching.
+cache = false
 # List of rules to enable exclusively (replaces defaults).
 enable = ["ALL"]
 # Additional rules to disable on top of the disable list (additive)
 extend-disable = ["MD082"]
 # List of file/directory patterns to exclude from linting.
 exclude = []
-
 
 # ------------------ #
 # rule level configs
