@@ -27,6 +27,7 @@
               just # just a command runner
               cocogitto # conventional commit toolkit
               typos # check misspelling
+              zizmor # lint github actions
               prek # better pre-commit
               rumdl # markdown linter
             ];
