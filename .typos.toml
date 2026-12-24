@@ -1,2 +1,2 @@
 [default]
-extend-ignore-re = ['NeetCode']
+extend-ignore-re = ["NeetCode"]
