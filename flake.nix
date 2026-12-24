@@ -30,6 +30,7 @@
               zizmor # lint github actions
               prek # better pre-commit
               rumdl # markdown linter
+              tombi # toml formatter and linter
             ];
             # The shell script executed when the environment is activated.
             shellHook = /* sh */ ''
